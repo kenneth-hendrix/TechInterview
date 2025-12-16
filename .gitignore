@@ -1,0 +1,76 @@
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# VS / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+
+# =========================
+# Build outputs
+# =========================
+bin/
+obj/
+out/
+
+# =========================
+# .NET / EF Core
+# =========================
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# EF Core local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Migrations temp files (keep actual migrations!)
+Migrations/**/obj/
+Migrations/**/bin/
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+*.tmp
+*.temp
+
+# =========================
+# Test artifacts
+# =========================
+TestResults/
+coverage/
+coverage.*
+
+# =========================
+# Publish output
+# =========================
+publish/
+
+# =========================
+# Secrets
+# =========================
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# =========================
+# Packages
+# =========================
+packages/
+*.nupkg
+
+# =========================
+# Misc
+# =========================
+*.swp
+*.bak
+
