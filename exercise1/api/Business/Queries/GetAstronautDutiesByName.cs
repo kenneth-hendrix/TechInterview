@@ -43,8 +43,12 @@ namespace StargateAPI.Business.Queries
             {
                 PersonId = personEntity.Id,
                 Name = personEntity.Name,
-                CurrentRank = personEntity.AstronautDetail?.CurrentRank,
-                CurrentDutyTitle = personEntity.AstronautDetail?.CurrentDutyTitle,
+                CurrentRank = personEntity.AstronautDetail != null 
+                    ? personEntity.AstronautDetail.CurrentRank 
+                    :  string.Empty,
+                CurrentDutyTitle = personEntity.AstronautDetail != null
+                    ? personEntity.AstronautDetail.CurrentDutyTitle 
+                    : string.Empty,
                 CareerStartDate = personEntity.AstronautDetail?.CareerStartDate ?? default,
                 CareerEndDate = personEntity.AstronautDetail?.CareerEndDate
             };
